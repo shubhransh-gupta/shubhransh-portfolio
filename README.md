@@ -27,7 +27,7 @@
 SHUBHRANSH BIOS v2.6 — An Energy Star Ally
 CPU            : Apple M-Series / Swift 6 Runtime @ 60fps   [OK]
 MEMORY CHECK   : 50M+ DAU Scale · 99.6% Crash-Free Sessions  [OK]
-LOADING        : Career.SYS (Pocket FM → Navi → MMT → Nuclei) [OK]
+LOADING        : Career.SYS (Coupang → Navi → MMT → Nuclei) [OK]
 MOUNTING       : OpenSource.DRV (Apple · Google · Fastlane)  [OK]
 DESIGN CREDITS : Sayana Chand.K (@schand-k) + Ishant Periwal [OK]
 

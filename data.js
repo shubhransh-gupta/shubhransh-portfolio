@@ -8,7 +8,7 @@ window.PORTFOLIO_DATA = {
     name: "Shubhransh Gupta",
     shortName: "SHUBHRANSH",
     role: "Senior iOS Engineer · SDE-2",
-    company: "Pocket FM",
+    company: "Coupang",
     location: "Bengaluru, India",
     phone: "+91-9108017934",
     email: "gupta.subhransh@gmail.com",
@@ -26,7 +26,7 @@ window.PORTFOLIO_DATA = {
       reference: "https://www.wallofportfolios.in/portfolios/ishant-periwal/"
     },
     tagline:
-      "5+ years building high-scale iOS platforms at Pocket FM, Navi, MakeMyTrip & Nuclei. Open-source contributor to Apple Swift, Google & Fastlane."
+      "5+ years building high-scale iOS platforms at Coupang, Navi, MakeMyTrip & Nuclei. Open-source contributor to Apple Swift, Google & Fastlane."
   },
 
   stats: [
@@ -38,7 +38,7 @@ window.PORTFOLIO_DATA = {
 
   experience: [
     {
-      company: "Pocket FM",
+      company: "Coupang",
       role: "SDE 2 · iOS",
       period: "Aug 2026 – Present",
       location: "Bengaluru, India",
@@ -202,7 +202,7 @@ window.PORTFOLIO_DATA = {
       label: "01 · Intro",
       kicker: "SHUBHRANSH_OS // RESUME DECK",
       title: "Shubhransh Gupta",
-      subtitle: "Senior iOS Engineer · SDE-2 at Pocket FM · Bengaluru",
+      subtitle: "Senior iOS Engineer · SDE-2 at Coupang · Bengaluru",
       accent: "#a3ff98",
       metric: "5+ YRS",
       metricSub: "Mobile Engineering",
@@ -213,10 +213,10 @@ window.PORTFOLIO_DATA = {
       ]
     },
     {
-      id: "pocketfm",
-      label: "02 · Pocket FM",
+      id: "coupang",
+      label: "02 · Coupang",
       kicker: "AUG 2026 – PRESENT // BENGALURU",
-      title: "Pocket FM — SDE 2",
+      title: "Coupang — SDE 2",
       subtitle: "Audio Fiction Platform · Stability & Monetization",
       accent: "#ff98e7",
       metric: "99.6%",
@@ -563,13 +563,13 @@ window.PORTFOLIO_DATA = {
 ===========================================
 
 Hi! I'm Shubhransh Gupta, a Senior iOS Engineer (SDE-2)
-at Pocket FM in Bengaluru, India.
+at Coupang in Bengaluru, India.
 
 For the past 5+ years, I've built mobile experiences
 that run at massive scale — from UPI banking at Nuclei
 and Unified Flights SDKs at MakeMyTrip, to CoreSpotlight
 & SceneDelegate architecture at Navi, and audio-ad
-monetization + 99.6% crash-free stability at Pocket FM.
+monetization + 99.6% crash-free stability at Coupang.
 
 WHAT I LOVE BUILDING:
 • Crisp, responsive Swift & SwiftUI interfaces
@@ -594,7 +594,7 @@ Website  : https://shubhransh.is-a.dev/`,
   chatPrompts: [
     {
       q: "Experience?",
-      a: "I'm currently SDE-2 (iOS) at Pocket FM (Aug 2026–Present), where I pushed crash-free sessions from 99.4% → 99.6%, built Profile Revamp v1/v2, and integrated audio ads. Before that: Navi (SDE-2), MakeMyTrip (Senior SWE / pod lead), and Nuclei (iOS Developer, NPCI UPI)."
+      a: "I'm currently SDE-2 (iOS) at Coupang (Aug 2026–Present), where I pushed crash-free sessions from 99.4% → 99.6%, built Profile Revamp v1/v2, and integrated audio ads. Before that: Navi (SDE-2), MakeMyTrip (Senior SWE / pod lead), and Nuclei (iOS Developer, NPCI UPI)."
     },
     {
       q: "Open Source PRs?",

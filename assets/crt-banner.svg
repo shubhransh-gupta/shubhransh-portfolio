@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 410" width="100%" role="img" aria-label="SHUBHRANSH OS — Retro CRT Desktop Portfolio">
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(180,185,195,0.12)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="lamp" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#fff0c8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#111214" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bezel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2eee5"/>
+      <stop offset="65%" stop-color="#e3dfd5"/>
+      <stop offset="100%" stop-color="#c3beb2"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3c86e8"/>
+      <stop offset="65%" stop-color="#7ab9f8"/>
+      <stop offset="100%" stop-color="#bfe0fd"/>
+    </linearGradient>
+    <clipPath id="crtScreen">
+      <rect x="240" y="54" width="640" height="270" rx="16"/>
+    </clipPath>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="rgba(0,0,0,0.06)"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Studio Room Backdrop -->
+  <rect width="1120" height="410" rx="18" fill="#111214"/>
+  <rect width="1120" height="410" rx="18" fill="url(#grid)"/>
+  <rect width="1120" height="410" rx="18" fill="url(#lamp)"/>
+
+  <!-- Left Sticky Note (Yellow) -->
+  <g transform="translate(64,108) rotate(-6)">
+    <rect width="122" height="106" rx="3" fill="#f3dd85" stroke="#1b1812" stroke-width="2.5"/>
+    <circle cx="61" cy="2" r="7" fill="#d93822" stroke="#1b1812" stroke-width="1.5"/>
+    <text x="61" y="42" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700" fill="#1c1a16">READ MY</text>
+    <text x="61" y="60" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700" fill="#1c1a16">RESUME!</text>
+    <text x="61" y="84" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" fill="#4a4332">Pocket FM · 5+ yrs</text>
+  </g>
+
+  <!-- Right Sticky Note (Blue) -->
+  <g transform="translate(932,118) rotate(5)">
+    <rect width="124" height="106" rx="3" fill="#9bd8ef" stroke="#14232a" stroke-width="2.5"/>
+    <circle cx="62" cy="2" r="7" fill="#d93822" stroke="#14232a" stroke-width="1.5"/>
+    <text x="62" y="42" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700" fill="#102129">GITHUB</text>
+    <text x="62" y="60" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700" fill="#102129">PROJECTS</text>
+    <text x="62" y="84" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" fill="#23414e">60+ live repos</text>
+  </g>
+
+  <!-- CRT Monitor Outer Bezel -->
+  <g filter="url(#shadow)">
+    <rect x="210" y="28" width="700" height="334" rx="32" fill="url(#bezel)" stroke="#9b968a" stroke-width="2.5"/>
+  </g>
+
+  <!-- Inner Recessed Bezel -->
+  <rect x="236" y="50" width="648" height="278" rx="19" fill="#1b1b1d"/>
+
+  <!-- Screen Contents (Bliss Wallpaper + resume.exe window) -->
+  <g clip-path="url(#crtScreen)">
+    <rect x="240" y="54" width="640" height="175" fill="url(#sky)"/>
+    <!-- Cloud -->
+    <ellipse cx="732" cy="96" rx="44" ry="15" fill="#ffffff" opacity="0.95"/>
+    <ellipse cx="708" cy="100" rx="28" ry="13" fill="#f3f8fe" opacity="0.95"/>
+    <ellipse cx="758" cy="102" rx="26" ry="12" fill="#e9f2fc" opacity="0.95"/>
+    <!-- Bliss Green Hills -->
+    <ellipse cx="380" cy="316" rx="340" ry="118" fill="#57a82a"/>
+    <ellipse cx="770" cy="310" rx="320" ry="112" fill="#6bbd34"/>
+    <path d="M 555 324 C 562 272, 578 242, 572 204 L 584 204 C 594 244, 588 274, 598 324 Z" fill="#6c707b" opacity="0.65"/>
+
+    <!-- Left Desktop Icons -->
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" fill="#ffffff" text-anchor="middle">
+      <rect x="256" y="70" width="32" height="32" rx="6" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.45)"/>
+      <text x="272" y="91" font-size="16">📄</text>
+      <text x="272" y="114">resume.exe</text>
+
+      <rect x="256" y="128" width="32" height="32" rx="6" fill="rgba(255,255,255,0.18)"/>
+      <text x="272" y="149" font-size="16">🐙</text>
+      <text x="272" y="172">github</text>
+
+      <rect x="256" y="186" width="32" height="32" rx="6" fill="rgba(255,255,255,0.18)"/>
+      <text x="272" y="207" font-size="16">✍️</text>
+      <text x="272" y="230">medium</text>
+    </g>
+
+    <!-- Retro OS Window Shadow & Frame -->
+    <rect x="316" y="78" width="538" height="202" rx="9" fill="#000" opacity="0.58"/>
+    <rect x="308" y="70" width="538" height="202" rx="9" fill="#f4f4f2" stroke="#000" stroke-width="3"/>
+    <!-- Window Title Bar -->
+    <path d="M 308 79 Q 308 70 317 70 L 837 70 Q 846 70 846 79 L 846 100 L 308 100 Z" fill="#d6d6d6" stroke="#000" stroke-width="2.5"/>
+    <text x="324" y="90" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5" font-weight="700" fill="#000">resume.exe — Shubhransh Gupta (SDE-2 · iOS)</text>
+    <circle cx="792" cy="85" r="7.5" fill="#98d2ff" stroke="#000" stroke-width="2"/>
+    <circle cx="812" cy="85" r="7.5" fill="#ffd859" stroke="#000" stroke-width="2"/>
+    <circle cx="832" cy="85" r="7.5" fill="#e18350" stroke="#000" stroke-width="2"/>
+
+    <!-- Window Interior Banner -->
+    <rect x="324" y="112" width="506" height="68" rx="6" fill="#111318" stroke="#000" stroke-width="2"/>
+    <text x="342" y="142" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="24" font-weight="800" fill="#a3ff98" letter-spacing="0.5">SHUBHRANSH OS</text>
+    <text x="342" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" fill="#d8dce3">Senior iOS Engineer · Pocket FM · ex-Navi, MakeMyTrip, Nuclei</text>
+    <rect x="716" y="128" width="96" height="32" rx="16" fill="#a3ff98" stroke="#000" stroke-width="2"/>
+    <text x="764" y="149" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700" fill="#000">ONLINE ●</text>
+
+    <!-- 4 Retro Stat Tiles -->
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" text-anchor="middle">
+      <rect x="324" y="192" width="118" height="60" rx="5" fill="#ffffe1" stroke="#000" stroke-width="2"/>
+      <text x="383" y="218" font-size="19" font-weight="800" fill="#000">5+ YRS</text>
+      <text x="383" y="238" font-size="9.5" fill="#333">iOS SCALE</text>
+
+      <rect x="453" y="192" width="118" height="60" rx="5" fill="#ffffe1" stroke="#000" stroke-width="2"/>
+      <text x="512" y="218" font-size="19" font-weight="800" fill="#000">99.6%</text>
+      <text x="512" y="238" font-size="9.5" fill="#333">CRASH-FREE</text>
+
+      <rect x="582" y="192" width="118" height="60" rx="5" fill="#ffffe1" stroke="#000" stroke-width="2"/>
+      <text x="641" y="218" font-size="19" font-weight="800" fill="#000">50M+</text>
+      <text x="641" y="238" font-size="9.5" fill="#333">DAILY USERS</text>
+
+      <rect x="711" y="192" width="119" height="60" rx="5" fill="#ffffe1" stroke="#000" stroke-width="2"/>
+      <text x="770" y="218" font-size="19" font-weight="800" fill="#000">7+ PRs</text>
+      <text x="770" y="238" font-size="9.5" fill="#333">APPLE / OSS</text>
+    </g>
+
+    <!-- Mini Taskbar inside CRT -->
+    <rect x="240" y="290" width="640" height="34" fill="#d6d6d6" stroke="#000" stroke-width="2"/>
+    <rect x="248" y="296" width="68" height="22" rx="5" fill="#a3ff98" stroke="#000" stroke-width="1.8"/>
+    <text x="282" y="311" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700" fill="#000">⊞ Start</text>
+    <rect x="324" y="296" width="90" height="22" rx="4" fill="#a8a8a8" stroke="#000" stroke-width="1.5"/>
+    <text x="369" y="311" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="700" fill="#000">📄 Resume</text>
+    <rect x="420" y="296" width="92" height="22" rx="4" fill="#e8e8e3" stroke="#000" stroke-width="1.5"/>
+    <text x="466" y="311" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" fill="#000">🐙 GitHub</text>
+    <rect x="814" y="296" width="56" height="22" rx="4" fill="#c6c6c1" stroke="#000" stroke-width="1.5"/>
+    <text x="842" y="311" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" fill="#000">21:30</text>
+
+    <!-- Scanline Overlay -->
+    <rect x="240" y="54" width="640" height="270" fill="url(#scan)"/>
+  </g>
+
+  <!-- CRT Chin Branding & LED -->
+  <circle cx="250" cy="344" r="9" fill="#2d2b27"/>
+  <text x="250" y="348" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" font-weight="700" fill="#f4f1ea">S</text>
+  <text x="268" y="348" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700" fill="#3a3833" letter-spacing="1.4">SHUBHRANSH CORP. · iOS WORKSTATION</text>
+  <rect x="798" y="334" width="76" height="20" rx="10" fill="rgba(255,255,255,0.55)" stroke="rgba(0,0,0,0.2)"/>
+  <circle cx="812" cy="344" r="4" fill="#00ffaa"/>
+  <text x="822" y="348" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" font-weight="700" fill="#222">ONLINE</text>
+
+  <!-- Desktop Tower Base -->
+  <rect x="330" y="362" width="460" height="30" rx="8" fill="#d8d3c8" stroke="#969186" stroke-width="2"/>
+  <circle cx="360" cy="377" r="9" fill="#e86f38" stroke="#222" stroke-width="2"/>
+  <g fill="rgba(0,0,0,0.22)">
+    <rect x="530" y="370" width="4" height="14" rx="2"/>
+    <rect x="540" y="370" width="4" height="14" rx="2"/>
+    <rect x="550" y="370" width="4" height="14" rx="2"/>
+    <rect x="560" y="370" width="4" height="14" rx="2"/>
+    <rect x="570" y="370" width="4" height="14" rx="2"/>
+    <rect x="580" y="370" width="4" height="14" rx="2"/>
+  </g>
+  <rect x="692" y="369" width="78" height="16" rx="3" fill="#222220"/>
+  <rect x="700" y="373" width="12" height="8" rx="1" fill="#4fa8ff"/>
+  <text x="720" y="381" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" fill="#e6e4de">my files</text>
+</svg>

@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://0xnull.vercel.app">
+  <a href="https://shubhcv.vercel.app">
     <img src="assets/crt-banner.svg" width="100%" alt="SHUBHRANSH OS — Retro CRT Monitor Desktop Portfolio"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://0xnull.vercel.app">
+  <a href="https://shubhcv.vercel.app">
     <img src="https://img.shields.io/badge/LIVE_OS-VERCEL-a3ff98?style=for-the-badge&logo=vercel&logoColor=000000&labelColor=111214" alt="Live on Vercel"/>
   </a>
   <a href="https://shubhransh-gupta.github.io/shubhransh-portfolio/">
@@ -31,7 +31,7 @@ LOADING        : Career.SYS (Pocket FM → Navi → MMT → Nuclei) [OK]
 MOUNTING       : OpenSource.DRV (Apple · Google · Fastlane)  [OK]
 DESIGN CREDITS : Sayana Chand.K (@schand-k) + Ishant Periwal [OK]
 
-C:\> LAUNCH https://0xnull.vercel.app
+C:\> LAUNCH https://shubhcv.vercel.app
 ```
 
 ---
@@ -59,7 +59,7 @@ Every app runs right inside the cream CRT monitor bezel — draggable, minimizab
 - **Studio CRT Hardware:** Matte cream bezel (`#e6e2d8`), subtle scanlines, glowing `#00ffaa` `ONLINE` LED, orange tower power button, `my files` floppy slot, desk props (mug & daisy vase), and clickable pinned sticky notes.
 - **Boot & Power Cycle:** BIOS POST screen with `Skip Boot [Enter]` → XP-style `welcome` band → Bliss-inspired green hills desktop → classic CRT collapse shutdown animation.
 - **Expand / Desk View:** Toggle between the cozy studio desk setup and full-viewport OS mode from the top nav pill or tray icon.
-- **Zero Build Tools:** Pure HTML5, CSS3, and vanilla JavaScript — deployed instantly on [Vercel](https://0xnull.vercel.app) and mirrored on GitHub Pages.
+- **Zero Build Tools:** Pure HTML5, CSS3, and vanilla JavaScript — deployed instantly on [Vercel](https://shubhcv.vercel.app) and mirrored on GitHub Pages.
 
 ---
 
@@ -99,14 +99,14 @@ python3 -m http.server 8765
 ---
 
 <p align="center">
-  <a href="https://0xnull.vercel.app">
+  <a href="https://shubhcv.vercel.app">
     <img src="assets/taskbar-footer.svg" width="100%" alt="SHUBHRANSH OS Taskbar Footer — Design by @schand-k"/>
   </a>
 </p>
 
 <p align="center">
   <sub>
-    <b>Live:</b> <a href="https://0xnull.vercel.app">0xnull.vercel.app</a> ·
+    <b>Live:</b> <a href="https://shubhcv.vercel.app">shubhcv.vercel.app</a> ·
     <b>Email:</b> <a href="mailto:gupta.subhransh@gmail.com">gupta.subhransh@gmail.com</a> ·
     <b>GitHub:</b> <a href="https://github.com/shubhransh-gupta">@shubhransh-gupta</a> ·
     <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/shubhransh-gupta/">shubhransh-gupta</a> ·

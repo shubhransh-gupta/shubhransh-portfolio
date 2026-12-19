@@ -98,9 +98,9 @@
     const lines = [
       { text: "CPU: Apple M-Series / Swift 6 Runtime @ 60fps OK", cls: "" },
       { text: "Memory Check: 50M+ DAU Scale · 99.6% Crash-Free Sessions OK", cls: "green" },
-      { text: "Loading Career.SYS (Pocket FM -> Navi -> MakeMyTrip -> Nuclei)...", cls: "" },
+      { text: "Loading Career.SYS (Coupang -> Navi -> MakeMyTrip -> Nuclei)...", cls: "" },
       { text: "Mounting OpenSource.DRV (Apple Swift, Google OSV, AppLovin, Fastlane)...", cls: "yellow" },
-      { text: "Design Credits: Sayana Chand.K (@schand-k) + Ishant Periwal template", cls: "" },
+      { text: "Mounting Resume.EXE & Live GitHub Explorer...", cls: "" },
       { text: "C:\\> LAUNCH_RESUME_OS.EXE", cls: "green" }
     ];
 

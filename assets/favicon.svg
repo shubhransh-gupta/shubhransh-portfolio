@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SHUBHRANSH OS favicon">
+  <!-- Cream CRT Bezel -->
+  <rect x="4" y="6" width="56" height="44" rx="10" fill="#e6e2d8" stroke="#000000" stroke-width="4"/>
+  <!-- Inner Dark CRT Screen -->
+  <rect x="11" y="13" width="42" height="27" rx="5" fill="#111318"/>
+  <!-- Lime Prompt / OS Initial -->
+  <text x="32" y="33" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" font-weight="800" fill="#a3ff98">S&gt;</text>
+  <!-- Power LED -->
+  <circle cx="48" cy="45" r="2.6" fill="#00ffaa"/>
+  <!-- Monitor Stand / Base -->
+  <rect x="20" y="50" width="24" height="5" rx="2" fill="#9d988d" stroke="#000000" stroke-width="2.5"/>
+</svg>
